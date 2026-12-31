@@ -1,0 +1,6 @@
+name: Callee calling a workflow not listed in a third repository
+on: workflow_call
+permissions: {}
+jobs:
+  nested:
+    uses: test-sshedge-org/gha-exp-conditional-call-lock/.github/workflows/unlisted.yml@d4ef5f0572bbd318290b33d63b10ce8afdd6379b
