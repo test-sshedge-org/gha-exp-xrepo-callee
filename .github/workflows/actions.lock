@@ -5,6 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/callee-nested-bad.yml': []
     '.github/workflows/callee-nested-good.yml': []
+    '.github/workflows/callee-stale.yml': []
     '.github/workflows/callee-steps.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/callee.yml': []
